@@ -1,2 +1,2 @@
 # juliandavis.github.io
-Julian Davis – Personal Biography
+Julian Davis Batavia – Personal Biography
